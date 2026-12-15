@@ -1,4 +1,4 @@
-# roomnis-translate-models
+# Roomnis-translate-models
 
 Bergamot translation models used by Roomnis, redistributed unmodified from
 Mozilla Firefox Translations (https://github.com/mozilla/translations).
