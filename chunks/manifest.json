@@ -1,0 +1,53 @@
+{
+ "en-ja/lex.50.50.enja.s2t.bin.gz": [
+  "lex.50.50.enja.s2t.bin.gz.b64.00",
+  "lex.50.50.enja.s2t.bin.gz.b64.01"
+ ],
+ "en-ja/model.enja.intgemm.alphas.bin.gz": [
+  "model.enja.intgemm.alphas.bin.gz.b64.00",
+  "model.enja.intgemm.alphas.bin.gz.b64.01",
+  "model.enja.intgemm.alphas.bin.gz.b64.02",
+  "model.enja.intgemm.alphas.bin.gz.b64.03",
+  "model.enja.intgemm.alphas.bin.gz.b64.04",
+  "model.enja.intgemm.alphas.bin.gz.b64.05",
+  "model.enja.intgemm.alphas.bin.gz.b64.06",
+  "model.enja.intgemm.alphas.bin.gz.b64.07",
+  "model.enja.intgemm.alphas.bin.gz.b64.08",
+  "model.enja.intgemm.alphas.bin.gz.b64.09",
+  "model.enja.intgemm.alphas.bin.gz.b64.10",
+  "model.enja.intgemm.alphas.bin.gz.b64.11",
+  "model.enja.intgemm.alphas.bin.gz.b64.12",
+  "model.enja.intgemm.alphas.bin.gz.b64.13",
+  "model.enja.intgemm.alphas.bin.gz.b64.14"
+ ],
+ "en-ja/srcvocab.enja.spm.gz": [
+  "srcvocab.enja.spm.gz.b64.00"
+ ],
+ "en-ja/trgvocab.enja.spm.gz": [
+  "trgvocab.enja.spm.gz.b64.00"
+ ],
+ "ja-en/lex.50.50.jaen.s2t.bin.gz": [
+  "lex.50.50.jaen.s2t.bin.gz.b64.00",
+  "lex.50.50.jaen.s2t.bin.gz.b64.01"
+ ],
+ "ja-en/model.jaen.intgemm.alphas.bin.gz": [
+  "model.jaen.intgemm.alphas.bin.gz.b64.00",
+  "model.jaen.intgemm.alphas.bin.gz.b64.01",
+  "model.jaen.intgemm.alphas.bin.gz.b64.02",
+  "model.jaen.intgemm.alphas.bin.gz.b64.03",
+  "model.jaen.intgemm.alphas.bin.gz.b64.04",
+  "model.jaen.intgemm.alphas.bin.gz.b64.05",
+  "model.jaen.intgemm.alphas.bin.gz.b64.06",
+  "model.jaen.intgemm.alphas.bin.gz.b64.07",
+  "model.jaen.intgemm.alphas.bin.gz.b64.08",
+  "model.jaen.intgemm.alphas.bin.gz.b64.09",
+  "model.jaen.intgemm.alphas.bin.gz.b64.10",
+  "model.jaen.intgemm.alphas.bin.gz.b64.11",
+  "model.jaen.intgemm.alphas.bin.gz.b64.12",
+  "model.jaen.intgemm.alphas.bin.gz.b64.13",
+  "model.jaen.intgemm.alphas.bin.gz.b64.14"
+ ],
+ "ja-en/vocab.jaen.spm.gz": [
+  "vocab.jaen.spm.gz.b64.00"
+ ]
+}
